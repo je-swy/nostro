@@ -88,8 +88,6 @@ nav {
   border-color: var(--white);
 }
 
-
-
 .sticky {
   position: fixed;
   top: 0;
@@ -102,7 +100,8 @@ nav {
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
-  padding: 12px (var(--padding-container) * 2);
+  padding: 12px calc(var(--padding-container) * 2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
 .nav__header_big {
@@ -190,6 +189,7 @@ nav {
     opacity: 1;
     visibility: visible;
     z-index: 1;
+    box-shadow: none;
   }
 
   .nav__links a {
